@@ -32,16 +32,19 @@ Follow [the Lab 13 walkthrough video](https://youtu.be/b6orsvT_oVQ) (8 min). The
 
 Any mode, from either support case. Capture the whole graphics window with the legend and the load multiplier readable.
 
-(add screenshot)
+<img width="1628" height="736" alt="image" src="https://github.com/user-attachments/assets/111f79b4-cc00-4b3c-9d30-15af41eeeab7" />
+
 
 ## 2. Load multipliers, both ends pinned
 
 The Tabular Data with the load multiplier of each mode.
 
-(add screenshot)
+<img width="167" height="352" alt="image" src="https://github.com/user-attachments/assets/31135273-5e43-4e59-a4f9-257f5769037c" />
+
 
 ## 3. Load multipliers, fixed-free
 
 The Tabular Data again, after the Fixed Support replaces the two Remote Displacements.
 
-(add screenshot)
+<img width="163" height="352" alt="image" src="https://github.com/user-attachments/assets/899593b1-4971-48c3-a67b-a28182825ee7" />
+
